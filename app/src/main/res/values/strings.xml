@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">AC_23_10_2025_GoogleMapsBasickMap</string>
+    <string name="api_key" translatable="false">AIzaSyDiHCfCjzf-C8A8ZaYPknAQEoJ_WYTxhhk</string>
+</resources>
